@@ -1,0 +1,15 @@
+/workspaces/codingchalmod2/Module2Challenge/bin/Debug/net8.0/Module2Challenge
+/workspaces/codingchalmod2/Module2Challenge/bin/Debug/net8.0/Module2Challenge.deps.json
+/workspaces/codingchalmod2/Module2Challenge/bin/Debug/net8.0/Module2Challenge.runtimeconfig.json
+/workspaces/codingchalmod2/Module2Challenge/bin/Debug/net8.0/Module2Challenge.dll
+/workspaces/codingchalmod2/Module2Challenge/bin/Debug/net8.0/Module2Challenge.pdb
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.AssemblyInfoInputs.cache
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.AssemblyInfo.cs
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.csproj.CoreCompileInputs.cache
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.sourcelink.json
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.dll
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/refint/Module2Challenge.dll
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.pdb
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/Module2Challenge.genruntimeconfig.cache
+/workspaces/codingchalmod2/Module2Challenge/obj/Debug/net8.0/ref/Module2Challenge.dll
